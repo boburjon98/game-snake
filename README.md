@@ -1,9 +1,27 @@
 # game-snake
 
-Classic Snake — canvas, high score in localStorage, pause with Space.
+Canvas Snake with pause, restart, and persistent high score.
 
 ![preview](preview.png)
+
+## Features
+
+- 24×24 grid, 110ms tick
+- Arrow keys / WASD · Space to pause
+- Best score in `localStorage`
+- Game-over overlay
+- GitHub Pages workflow
+
+## Run locally
 
 ```bash
 python -m http.server 5173
 ```
+
+## Deploy
+
+Settings → Pages → Source: **GitHub Actions**.
+
+## License
+
+MIT
