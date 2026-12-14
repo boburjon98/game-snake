@@ -1,4 +1,6 @@
-# game-snake
+﻿# game-snake
+
+**[Live demo](https://boburjon98.github.io/game-snake/)** · Play Snake in the browser
 
 Canvas Snake with pause, restart, and persistent high score.
 
