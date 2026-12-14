@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Snake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Snake</h1>
+        <p>Arrows / WASD · Pause with Space</p>
+      </div>
+      <div class="scores">
+        <div><span>Score</span><strong id="score">0</strong></div>
+        <div><span>Best</span><strong id="best">0</strong></div>
+      </div>
+    </header>
+    <canvas id="game" width="480" height="480" aria-label="Snake game board"></canvas>
+    <div class="bar">
+      <button id="restart" type="button">Restart</button>
+      <p id="hint">Press any arrow to start</p>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
